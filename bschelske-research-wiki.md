@@ -1,4 +1,3 @@
-# bschelske/research/wiki
 ## ImageJ Macros
 
 ### Circle Pro Tool
